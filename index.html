@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="5;url=https://surviveaufe.github.io/">
+  <title>SurviveAUFE 已迁移</title>
+  <script>
+    const destination = 'https://surviveaufe.github.io'
+    const { href, origin, pathname } = window.location
+    const path = pathname.replace(/^\/SurviveAUFE(?=\/|$)/, '') || '/'
+    const suffix = href.slice(origin.length + pathname.length)
+    window.location.replace(destination + path + suffix)
+  </script>
+</head>
+<body>
+  <p>SurviveAUFE 已迁移。<a href="https://surviveaufe.github.io/">前往新站</a></p>
+</body>
+</html>
